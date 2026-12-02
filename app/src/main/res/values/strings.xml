@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">BKK SMKN 6 (2)</string>
+    <string name="logo_desc">Logo BKK SMKN 6</string>
+
+    <string name="nav_lowongan">Lowongan</string>
+    <string name="nav_berita">Berita</string>
+    <string name="nav_perusahaan">Perusahaan</string>
+
+    <string name="cari_lowongan">Lowongan</string>
+    <string name="hint_cari_lokasi">Cari lokasi lowongan</string>
+    <string name="cari_berita">Cari Berita</string>
+    <string name="cari_perusahaan">Cari perusahaan</string>
+
+    <string name="data_kosong">Data tidak ditemukan</string>
+    <string name="coba_lagi">Coba lagi</string>
+
+    <string name="detail_lowongan">Detail lowongan</string>
+    <string name="detail_berita">Detail berita</string>
+    <string name="detail_perusahaan">Detail perusahaan</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="lowongan_dibuka">Lowongan yang dibuka</string>
+    <string name="lamar_lewat_bkk">Lamar lewat BKK</string>
+    <string name="link_gagal">Tidak dapat membuka tautan</string>
+
+
+</resources>
